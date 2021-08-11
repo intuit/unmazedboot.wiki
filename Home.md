@@ -42,3 +42,4 @@ BUILD SUCCESSFUL in 16s
 # Make Runtime Faster
 
 * Use Spring Native
+  * https://github.com/ayltai/spring-graalvm-native-plugin
